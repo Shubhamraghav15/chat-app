@@ -20,7 +20,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # See https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-f1!^a@w%)5iu@7_)m25cf#mv2bw-(1=h8)(2ex)_8g-qoq#(vm'
+SECRET_KEY = 'YOUR_SECRET_KEY'
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
@@ -100,7 +100,7 @@ DATABASES = {
         'ENGINE': 'django.db.backends.postgresql',
         'NAME': 'mychatdb',
         'USER': 'dbuser',
-        'PASSWORD': '12151999',
+        'PASSWORD': 'dbPassword',
         'HOST': 'localhost',
         'PORT': '5432',
     }
